@@ -1,0 +1,12 @@
+# Environment
+.venv/
+
+# Python
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Misc
+.temp/
